@@ -256,7 +256,6 @@
         (ok royalty-amount)
     )
 )
-
 ;; Update patent status (owner only)
 (define-public (update-patent-status (patent-id uint) (is-active bool))
     (let
