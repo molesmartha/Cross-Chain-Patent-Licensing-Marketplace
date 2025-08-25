@@ -333,7 +333,6 @@
         (ok true)
     )
 )
-
 ;; Admin function to update platform fee
 (define-public (set-platform-fee-rate (new-rate uint))
     (begin
