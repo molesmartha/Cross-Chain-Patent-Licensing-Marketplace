@@ -271,7 +271,6 @@
         (ok true)
     )
 )
-
 ;; Update patent pricing (owner only)
 (define-public (update-patent-pricing 
     (patent-id uint) 
