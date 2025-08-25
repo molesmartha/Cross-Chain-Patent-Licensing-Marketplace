@@ -295,7 +295,6 @@
         (ok true)
     )
 )
-
 ;; Register cross-chain mapping
 (define-public (register-cross-chain-mapping 
     (stacks-patent-id uint)
