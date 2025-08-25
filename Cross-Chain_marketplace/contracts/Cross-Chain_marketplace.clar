@@ -219,7 +219,6 @@
         (ok license-id)
     )
 )
-
 ;; Pay royalties for patent usage
 (define-public (pay-royalties 
     (patent-id uint)
